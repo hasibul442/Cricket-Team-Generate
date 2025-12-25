@@ -1,0 +1,5 @@
+.container {
+  min-height: 100vh;
+  padding: 2rem;
+  background: linear-gradient(to bottom, #fff3e0, #ffffff);
+}
